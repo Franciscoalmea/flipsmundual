@@ -1,0 +1,292 @@
+<!--
+ * Copyright (c) 2026 MyCompany LLC
+ *
+ * Licensed under the Apache License, Version 2.0 (the "License");
+ * you may not use this file except in compliance with the License.
+ * You may obtain a copy of the License at
+ *
+ *     http://www.apache.org/licenses/LICENSE-2.0
+ *
+ * Unless required by applicable law or agreed to in writing, software
+ * distributed under the License is distributed on an "AS IS" BASIS,
+ * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ * See the License for the specific language governing permissions and
+ * limitations under the License.
+ -->
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Flips × Copa del Mundo 2026 — ¡Juega y Gana!</title>
+  <meta name="description" content="Flips, el snack favorito de Venezuela, se une a la fiebre del fútbol 2026. Juega el lanzamiento de penalti Flips y demuestra que eres campeón." />
+  <meta name="robots" content="index, follow" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Bebas+Neue&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════ NAVIGATION ═══════════════════ -->
+  <nav id="main-nav" class="nav" aria-label="Navegación principal">
+    <div class="nav__inner">
+      <a href="#hero" class="nav__logo" aria-label="Flips inicio">
+        <img src="assets/images/flips_logo.png" alt="Flips Logo" class="nav__logo-img" />
+      </a>
+      <ul class="nav__links" role="list">
+        <li><a href="#historia" class="nav__link">Nuestra Historia</a></li>
+        <li><a href="#game-section" class="nav__link">El Juego</a></li>
+        <li><a href="#productos" class="nav__link">Productos</a></li>
+      </ul>
+      <a href="#game-section" class="btn btn--outline nav__cta" id="nav-play-btn">¡Jugar Ahora!</a>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════ HERO ═══════════════════ -->
+  <section id="hero" class="hero" aria-labelledby="hero-title">
+    <div class="hero__bg-circles" aria-hidden="true">
+      <span class="hero__circle hero__circle--1"></span>
+      <span class="hero__circle hero__circle--2"></span>
+      <span class="hero__circle hero__circle--3"></span>
+    </div>
+    <div class="hero__inner">
+      <div class="hero__text">
+        <span class="hero__eyebrow" aria-label="Copa del Mundo de Fútbol 2026">⚽ Mundial de Fútbol 2026</span>
+        <h1 id="hero-title" class="hero__title">
+          Flips te lleva<br/><em>al gol</em>
+        </h1>
+        <p class="hero__subtitle">
+          El snack más fanático de Venezuela se une a la fiesta del fútbol. 
+          Lanza el penalti perfecto y lleva a tu equipo a la gloria.
+        </p>
+        <div class="hero__actions">
+          <a href="#game-section" class="btn btn--primary btn--lg" id="hero-play-btn">🎯 Jugar el Penalti</a>
+          <a href="#historia" class="btn btn--ghost" id="hero-story-btn">Conoce Flips</a>
+        </div>
+      </div>
+      <div class="hero__visual" aria-hidden="true">
+        <div class="hero__img-wrap">
+          <img src="assets/images/flips_hero.png" alt="Flips snack celebrando el mundial" class="hero__img" />
+          <div class="hero__float hero__float--ring">🔵</div>
+          <div class="hero__float hero__float--ball">⚽</div>
+          <div class="hero__float hero__float--star">⭐</div>
+        </div>
+      </div>
+    </div>
+    <div class="hero__scroll-hint" aria-hidden="true">
+      <span class="hero__scroll-label">Descubre más</span>
+      <span class="hero__scroll-arrow">↓</span>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ HISTORIA ═══════════════════ -->
+  <section id="historia" class="section historia" aria-labelledby="historia-title">
+    <div class="section__inner">
+      <span class="section__eyebrow">Nuestra Historia</span>
+      <h2 id="historia-title" class="section__title">El snack que<br/>conquistó Venezuela</h2>
+      <div class="historia__grid">
+        <div class="historia__card" id="hist-card-1">
+          <div class="historia__card-icon" aria-hidden="true">🌽</div>
+          <h3 class="historia__card-title">Sabor Original</h3>
+          <p class="historia__card-desc">Desde su lanzamiento, Flips conquistó el corazón de los venezolanos con su sabor único e irresistible.</p>
+        </div>
+        <div class="historia__card" id="hist-card-2">
+          <div class="historia__card-icon" aria-hidden="true">🥛</div>
+          <h3 class="historia__card-title">Con o sin Leche</h3>
+          <p class="historia__card-desc">La versatilidad de Flips lo hace perfecto en cualquier momento: solo, con leche, o como snack en cualquier lugar.</p>
+        </div>
+        <div class="historia__card" id="hist-card-3">
+          <div class="historia__card-icon" aria-hidden="true">🏆</div>
+          <h3 class="historia__card-title">Snack Campeón</h3>
+          <p class="historia__card-desc">Innovación continua y sabor inigualable. Flips siempre buscando nuevas formas de sorprender a sus fans.</p>
+        </div>
+        <div class="historia__card" id="hist-card-4">
+          <div class="historia__card-icon" aria-hidden="true">❤️</div>
+          <h3 class="historia__card-title">Pasión venezolana</h3>
+          <p class="historia__card-desc">Más que un snack, Flips es parte de la cultura venezolana. Generaciones crecieron disfrutando su sabor inconfundible.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ STADIUM BANNER ═══════════════════ -->
+  <section class="stadium-banner" aria-label="Estadio mundialista">
+    <div class="stadium-banner__img-wrap">
+      <img src="assets/images/stadium.png" alt="Estadio mundialista celebrando el campeonato" class="stadium-banner__img" />
+      <div class="stadium-banner__overlay" aria-hidden="true"></div>
+    </div>
+    <div class="stadium-banner__content">
+      <p class="stadium-banner__quote">"El fútbol y los Flips: <strong>la combinación perfecta</strong>"</p>
+      <a href="#game-section" class="btn btn--primary" id="stadium-play-btn">¡Lanza tu penalti!</a>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ GAME SECTION ═══════════════════ -->
+  <section id="game-section" class="section game-section" aria-labelledby="game-title">
+    <div class="game-section__inner">
+      <div class="game-section__header">
+        <span class="section__eyebrow">El Desafío Flips</span>
+        <h2 id="game-title" class="section__title">Tanda de Penaltis<br/><em>Flips 2026</em></h2>
+        <p class="game-section__desc">
+          5 penaltis. 5 oportunidades. ¿Puedes llevar a Venezuela al campeonato?<br/>
+          Apunta con el cursor y lanza con el poder de Flips.
+        </p>
+      </div>
+
+      <!-- GAME CONTAINER -->
+      <div class="game-wrapper" id="game-wrapper" role="main" aria-label="Juego de penaltis Flips">
+
+        <!-- START SCREEN -->
+        <div class="game-screen game-screen--start" id="screen-start">
+          <div class="game-screen__content">
+            <div class="game-screen__trophy" aria-hidden="true">🏆</div>
+            <h3 class="game-screen__title">¿Listo para ser campeón?</h3>
+            <p class="game-screen__text">Tendrás <strong>5 penaltis</strong>. Haz clic en el área del arco para disparar. ¡El portero intentará atajarte!</p>
+            <div class="game-screen__rules">
+              <div class="game-rule" id="rule-1">
+                <span class="game-rule__icon" aria-hidden="true">🎯</span>
+                <span class="game-rule__text">Haz clic en la zona del arco para apuntar</span>
+              </div>
+              <div class="game-rule" id="rule-2">
+                <span class="game-rule__icon" aria-hidden="true">⚽</span>
+                <span class="game-rule__text">El balón irá hacia donde hiciste clic</span>
+              </div>
+              <div class="game-rule" id="rule-3">
+                <span class="game-rule__icon" aria-hidden="true">🥅</span>
+                <span class="game-rule__text">El portero se moverá aleatoriamente</span>
+              </div>
+            </div>
+            <button class="btn btn--primary btn--lg" id="btn-start-game" aria-label="Comenzar el juego de penaltis">
+              ⚽ ¡Comenzar!
+            </button>
+          </div>
+        </div>
+
+        <!-- PLAY SCREEN -->
+        <div class="game-screen game-screen--play" id="screen-play" style="display:none;">
+          <div class="game-hud">
+            <div class="game-hud__item" id="hud-score-wrap">
+              <span class="game-hud__label">Goles</span>
+              <span class="game-hud__value" id="hud-score" aria-live="polite">0</span>
+            </div>
+            <div class="game-hud__item game-hud__item--center" id="hud-kick-wrap">
+              <span class="game-hud__label">Penalti</span>
+              <span class="game-hud__value" id="hud-kick" aria-live="polite">1 / 5</span>
+            </div>
+            <div class="game-hud__item" id="hud-misses-wrap">
+              <span class="game-hud__label">Fallos</span>
+              <span class="game-hud__value" id="hud-misses" aria-live="polite">0</span>
+            </div>
+          </div>
+
+          <!-- FIELD / GOAL CANVAS AREA -->
+          <div class="field-wrap" id="field-wrap">
+            <div class="goal-area" id="goal-area" role="button" tabindex="0" aria-label="Área de la portería - haz clic para lanzar" aria-describedby="game-instruction">
+              <canvas id="game-canvas" width="600" height="340" aria-hidden="true"></canvas>
+              <div class="goal-crosshair" id="goal-crosshair" aria-hidden="true">
+                <span class="crosshair__label">Clic aquí para disparar</span>
+              </div>
+            </div>
+            <div class="field-floor" id="field-floor">
+              <div class="penalty-spot" aria-hidden="true"></div>
+            </div>
+          </div>
+
+          <p id="game-instruction" class="game-instruction" aria-live="assertive">Haz clic en el arco para lanzar el penalti</p>
+          <div class="game-feedback" id="game-feedback" aria-live="assertive"></div>
+        </div>
+
+        <!-- RESULT SCREEN -->
+        <div class="game-screen game-screen--result" id="screen-result" style="display:none;">
+          <div class="game-screen__content">
+            <div class="result-icon" id="result-icon" aria-hidden="true"></div>
+            <h3 class="game-screen__title" id="result-title"></h3>
+            <p class="game-screen__text" id="result-message"></p>
+            <div class="result-score-display">
+              <span class="result-score__label">Resultado Final</span>
+              <span class="result-score__value" id="result-score" aria-live="polite"></span>
+            </div>
+            <div class="result-stars" id="result-stars" aria-hidden="true"></div>
+            <div class="result-actions">
+              <button class="btn btn--primary" id="btn-play-again" aria-label="Jugar nuevamente">🔄 Jugar de Nuevo</button>
+              <button class="btn btn--ghost" id="btn-share" aria-label="Compartir resultado">📤 Compartir</button>
+            </div>
+            <p class="result-promo">¿Disfrutaste el juego? ¡Consigue Flips en tu tienda más cercana y celebra cada gol con el snack campeón!</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ PRODUCTOS ═══════════════════ -->
+  <section id="productos" class="section productos" aria-labelledby="productos-title">
+    <div class="section__inner">
+      <span class="section__eyebrow">La Familia Flips</span>
+      <h2 id="productos-title" class="section__title">Elige tu favorito</h2>
+      <div class="productos__grid">
+        <article class="producto-card" id="prod-original">
+          <div class="producto-card__emoji" aria-hidden="true">🌽</div>
+          <div class="producto-card__badge">Clásico</div>
+          <h3 class="producto-card__name">Flips Original</h3>
+          <p class="producto-card__desc">El sabor que inició todo. Crujiente, sabroso y siempre a la mano para cualquier momento.</p>
+          <div class="producto-card__tags">
+            <span class="tag">Con Leche</span>
+            <span class="tag">Solo</span>
+          </div>
+        </article>
+        <article class="producto-card producto-card--featured" id="prod-mundial">
+          <div class="producto-card__badge producto-card__badge--special">⚽ Edición Mundial</div>
+          <div class="producto-card__emoji" aria-hidden="true">🏆</div>
+          <h3 class="producto-card__name">Flips Campeón 2026</h3>
+          <p class="producto-card__desc">Edición especial para el Mundial. El mismo gran sabor con el espíritu campeón del fútbol venezolano.</p>
+          <div class="producto-card__tags">
+            <span class="tag">Edición Limitada</span>
+            <span class="tag">Especial</span>
+          </div>
+        </article>
+        <article class="producto-card" id="prod-chocolate">
+          <div class="producto-card__emoji" aria-hidden="true">🍫</div>
+          <div class="producto-card__badge">Favorito</div>
+          <h3 class="producto-card__name">Flips Chocolate</h3>
+          <p class="producto-card__desc">Para los que quieren un toque dulce. Flips con sabor a chocolate, perfecto para el desayuno o merienda.</p>
+          <div class="producto-card__tags">
+            <span class="tag">Dulce</span>
+            <span class="tag">Con Leche</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ FOOTER ═══════════════════ -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <img src="assets/images/flips_logo.png" alt="Flips Logo" class="footer__logo" />
+        <p class="footer__tagline">El snack perfecto para cada momento</p>
+      </div>
+      <div class="footer__links">
+        <h4 class="footer__links-title">Síguenos</h4>
+        <ul class="footer__social" role="list">
+          <li><a href="#" class="footer__social-link" id="social-ig" aria-label="Instagram de Flips">📸 Instagram</a></li>
+          <li><a href="#" class="footer__social-link" id="social-fb" aria-label="Facebook de Flips">👍 Facebook</a></li>
+          <li><a href="#" class="footer__social-link" id="social-tw" aria-label="Twitter de Flips">🐦 Twitter</a></li>
+        </ul>
+      </div>
+      <div class="footer__legal">
+        <p>© 2026 Flips. Todos los derechos reservados.</p>
+        <p class="footer__disclaimer">Este microsite es una experiencia de marca independiente. No está afiliado ni patrocinado por ninguna organización oficial de fútbol.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- GOAL CELEBRATION OVERLAY -->
+  <div class="celebration-overlay" id="celebration-overlay" aria-hidden="true">
+    <div class="confetti-wrap" id="confetti-wrap"></div>
+    <div class="celebration-msg" id="celebration-msg"></div>
+  </div>
+
+  <script src="assets/js/game.js"></script>
+</body>
+</html>
